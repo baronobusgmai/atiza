@@ -5679,5 +5679,44 @@
         "url": "https:\/\/concerts.cat\/es\/events\/ypnosi-4511",
         "critica": "",
         "opinion": ""
+    },
+    {
+        "fecha": "2027-02-14",
+        "hora": "17:30",
+        "titulo": "Enslaved",
+        "lugar": "Razzmatazz",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/enslaved-4745",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-14",
+        "hora": "18:30",
+        "titulo": "HOLLYLOVE",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/hollylove-5700",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-14",
+        "hora": "19:00",
+        "titulo": "pablopablo",
+        "lugar": "Paral·lel 62",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/pablopablo-4746",
+        "critica": "",
+        "opinion": ""
     }
 ]
