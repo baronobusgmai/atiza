@@ -3134,6 +3134,19 @@
     },
     {
         "fecha": "2026-12-18",
+        "hora": "20:30",
+        "titulo": "Monodimpled",
+        "lugar": "Sala Taro",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/monodimpled-5727",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2026-12-18",
         "hora": "19:00",
         "titulo": "Oratori de Nadal",
         "lugar": "L'Auditori",
@@ -4499,6 +4512,19 @@
     },
     {
         "fecha": "2027-01-17",
+        "hora": "19:00",
+        "titulo": "Frames Percussion",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/frames-percussion-5733",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-01-17",
         "hora": "—",
         "titulo": "Gorka Benítez",
         "lugar": "Jamboree Jazz Club",
@@ -4533,6 +4559,19 @@
         "nota": "",
         "imagen": "",
         "url": "https:\/\/concerts.cat\/es\/events\/mico-4903",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-01-18",
+        "hora": "19:30",
+        "titulo": "Sabrina Gárdez",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/sabrina-gardez-5734",
         "critica": "",
         "opinion": ""
     },
