@@ -2562,6 +2562,32 @@
     },
     {
         "fecha": "2026-12-12",
+        "hora": "17:00",
+        "titulo": "Adeline",
+        "lugar": "Lycée Français de Barcelone",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/adeline-5804",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2026-12-12",
+        "hora": "21:30",
+        "titulo": "Adeline",
+        "lugar": "Hotel Avenida Palace",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/adeline-5803",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2026-12-12",
         "hora": "20:30",
         "titulo": "Algora",
         "lugar": "Sala Taro",
@@ -3272,6 +3298,19 @@
         "nota": "",
         "imagen": "",
         "url": "https:\/\/concerts.cat\/es\/events\/elio-toffana-2407",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2026-12-19",
+        "hora": "22:00",
+        "titulo": "Giovanni Ghizzani",
+        "lugar": "Velvet Room",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/giovanni-ghizzani-5805",
         "critica": "",
         "opinion": ""
     },
@@ -5838,6 +5877,19 @@
     },
     {
         "fecha": "2027-02-11",
+        "hora": "11:30",
+        "titulo": "Clàssics del western",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/classics-del-western-5809",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-11",
         "hora": "20:00",
         "titulo": "Concert solidari Mare Mundi",
         "lugar": "L'Auditori",
@@ -5929,6 +5981,19 @@
     },
     {
         "fecha": "2027-02-12",
+        "hora": "20:00",
+        "titulo": "Lucy Railton",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/lucy-railton-5812",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-12",
         "hora": "21:00",
         "titulo": "Natalia Lacunza",
         "lugar": "Razzmatazz",
@@ -5937,6 +6002,19 @@
         "nota": "",
         "imagen": "",
         "url": "https:\/\/concerts.cat\/es\/events\/natalia-lacunza-4744",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-12",
+        "hora": "20:00",
+        "titulo": "Orquestra Reial del Concertgebouw - Klaus Mäkelä",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/orquestra-reial-del-concertgebouw-klaus-makela-5810",
         "critica": "",
         "opinion": ""
     },
@@ -5980,6 +6058,19 @@
         "opinion": ""
     },
     {
+        "fecha": "2027-02-12",
+        "hora": "21:00",
+        "titulo": "Thomas Ankersmit",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/thomas-ankersmit-5811",
+        "critica": "",
+        "opinion": ""
+    },
+    {
         "fecha": "2027-02-13",
         "hora": "20:30",
         "titulo": "Aiko El Grupo",
@@ -6002,6 +6093,19 @@
         "nota": "",
         "imagen": "",
         "url": "https:\/\/concerts.cat\/es\/events\/allergiques-al-pollen-4512",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-13",
+        "hora": "19:00",
+        "titulo": "El Piano de Mozart",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/el-piano-de-mozart-5813",
         "critica": "",
         "opinion": ""
     },
@@ -6067,6 +6171,19 @@
         "nota": "",
         "imagen": "",
         "url": "https:\/\/concerts.cat\/es\/events\/ypnosi-4511",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-13",
+        "hora": "20:00",
+        "titulo": "b1n0",
+        "lugar": "L'Auditori",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/b1n0-5814",
         "critica": "",
         "opinion": ""
     },
@@ -6171,6 +6288,32 @@
         "nota": "",
         "imagen": "",
         "url": "https:\/\/concerts.cat\/es\/events\/undertale-the-determination-symphony-2937",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-17",
+        "hora": "20:00",
+        "titulo": "Lewis OfMan",
+        "lugar": "Sala Apolo",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/lewis-ofman-4515",
+        "critica": "",
+        "opinion": ""
+    },
+    {
+        "fecha": "2027-02-17",
+        "hora": "19:30",
+        "titulo": "Seun Kuti",
+        "lugar": "Sala Apolo",
+        "ciudad": "Barcelona",
+        "genero": "Música",
+        "nota": "",
+        "imagen": "",
+        "url": "https:\/\/concerts.cat\/es\/events\/seun-kuti-5492",
         "critica": "",
         "opinion": ""
     }
